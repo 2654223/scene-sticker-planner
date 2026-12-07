@@ -1,0 +1,1532 @@
+{
+  "version": "1.1.0",
+  "updated": "2026-11-12",
+  "schema": "theme.layers.{subject|foreground|midground|background|fragments}[] = {name,size,tag,material_hint}",
+  "tag_legend": {
+    "cover": "视觉焦点/主体",
+    "seam": "专门遮挡拼缝",
+    "highlight": "高光提亮（深色场景必需）",
+    "texture": "大面积纹理打底",
+    "plain": "普通元素"
+  },
+  "themes": {
+    "old_street": {
+      "name": "旧街区",
+      "aliases": ["旧街区", "老街", "旧城", "老街道", "old street"],
+      "style_tags": ["复古", "怀旧"],
+      "mood": "暖调怀旧，有生活痕迹",
+      "dark_scene": false,
+      "default_palette": "warm_retro",
+      "layers": {
+        "subject": [
+          {"name": "三层旧居民楼", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "转角杂货铺门头", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "街边修鞋小摊", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "爬墙藤蔓", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "铁艺栏杆", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "路边落叶堆", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "红色塑料凳", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "晾衣绳与白衬衫", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "门口盆栽", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "老式路灯", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木框橱窗", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "二八自行车", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "绿色邮筒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水泥电线杆", "size": "M", "tag": "seam", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "旧砖墙纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "褪色水泥地面", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "灰白天空打底", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "铁皮卷帘门底纹", "size": "M", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "锈迹污渍贴", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "橘猫贴纸", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "手写价格标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "旧报纸碎片", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "电线上的小鸟", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "碎瓦片", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "雨后水痕", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "玻璃反光点", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "rain_night_study": {
+      "name": "雨夜书房",
+      "aliases": ["雨夜书房", "雨夜书桌", "雨夜窗边", "rainy study"],
+      "style_tags": ["治愈", "复古"],
+      "mood": "冷蓝雨夜里的暖黄灯光",
+      "dark_scene": true,
+      "default_palette": "cold_rain",
+      "layers": {
+        "subject": [
+          {"name": "满墙落地书架", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "窗边原木书桌", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "扶手沙发角", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "窗台绿萝", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "散落的精装书", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "陶瓷马克杯", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "雨滴贴片", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "亚麻窗帘褶皱", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "打盹的猫", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "黄铜台灯", "size": "M", "tag": "highlight", "material_hint": "PET"},
+          {"name": "木窗框", "size": "L", "tag": "seam", "material_hint": "和纸"},
+          {"name": "旧地毯", "size": "M", "tag": "texture", "material_hint": "和纸"},
+          {"name": "小圆边几", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "挂画相框", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "深蓝雨夜天空", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "斜向雨丝纹理", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "湿玻璃反光底", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "暗色木地板", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "暖黄光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "玻璃水珠", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "手写便签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "钢笔字迹胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "细碎星点光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "布艺书签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "咖啡渍圆环", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "睡衣挂在椅背", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "autumn_forest": {
+      "name": "秋日森林",
+      "aliases": ["秋日森林", "秋天森林", "秋林", "autumn forest"],
+      "style_tags": ["治愈", "童话"],
+      "mood": "暖橙雾气与丁达尔光",
+      "dark_scene": false,
+      "default_palette": "autumn_amber",
+      "layers": {
+        "subject": [
+          {"name": "巨大枫树", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "林间木屋", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "倒木与树桩", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景落叶", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "蕨类丛", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "南瓜", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "松鼠", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "枯枝藤蔓", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "蘑菇丛", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "白桦树干", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木栅栏", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "石阶", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "小溪", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "林间木牌", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "暖橙雾气", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "落叶铺地", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "远处树影剪影", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "朦胧天光", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "丁达尔光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "飘落叶片", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "萤火点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "手写木牌字", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "苔藓块", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "松果", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "cyber_alley": {
+      "name": "赛博小巷",
+      "aliases": ["赛博小巷", "赛博朋克小巷", "霓虹小巷", "cyber alley"],
+      "style_tags": ["科幻", "末日"],
+      "mood": "霓虹紫青、湿地面、蒸汽",
+      "dark_scene": true,
+      "default_palette": "neon_cyan",
+      "layers": {
+        "subject": [
+          {"name": "赛博塔楼", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "全息广告牌", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "霓虹店招墙", "size": "M", "tag": "cover", "material_hint": "镭射"}
+        ],
+        "foreground": [
+          {"name": "前景电缆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "蒸汽雾团", "size": "M", "tag": "highlight", "material_hint": "PET"},
+          {"name": "金属油桶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "垃圾桶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "雨棚", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "废弃机器人", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "霓虹招牌", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "自动贩卖机", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "蒸汽管道", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "空调外机", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "铁皮楼梯", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "霓虹紫黑天幕", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "湿地面反光", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "楼群剪影", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "电缆网底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "全息碎片", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "故障条纹", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "灯牌文字", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "电流火花", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "雨水溅点", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "涂鸦贴纸", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "警示胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "数据光点", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "retro_store": {
+      "name": "复古便利店",
+      "aliases": ["复古便利店", "便利店", "老便利店", "retro store"],
+      "style_tags": ["复古", "治愈"],
+      "mood": "米黄墙砖与荧光灯管",
+      "dark_scene": false,
+      "default_palette": "retro_pop",
+      "layers": {
+        "subject": [
+          {"name": "便利店门头", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "玻璃橱窗", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "收银台", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "门口自行车", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "饮料箱堆", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "门口盆栽", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "遮阳伞", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "广告立牌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便利店猫", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "冰柜", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "货架", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "霓虹 OPEN 牌", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "门口地垫", "size": "S", "tag": "texture", "material_hint": "和纸"},
+          {"name": "关东煮台", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "米黄墙砖", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "水磨石地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "遮阳棚条纹底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "玻璃门底", "size": "M", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "价格标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "促销爆炸贴", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "饮料瓶", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "玻璃反光条", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "手写便条", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "贴纸胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "荧光灯管光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "购物小票", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "apocalypse_ruins": {
+      "name": "末日废墟",
+      "aliases": ["末日废墟", "废土", "废墟", "apocalypse", "ruins"],
+      "style_tags": ["末日", "科幻"],
+      "mood": "灰烬天空与冷硬残骸",
+      "dark_scene": true,
+      "default_palette": "ash_gray",
+      "layers": {
+        "subject": [
+          {"name": "残破大楼", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "废弃加油站", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "倒塌天桥", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景碎石", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "断裂钢筋", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "焦黑木板", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "杂草丛", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "破布条", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "废弃轮胎", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "废弃公交", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "枯树", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "倒塌路牌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "铁丝网", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "断裂高架", "size": "L", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "灰烬天空", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "龟裂地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "废墟剪影", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "辐射尘雾", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "火花点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "尘埃颗粒", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "血迹污渍", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "警示胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "弹孔贴", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "锈斑块", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "碎玻璃", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "乌鸦", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "star_window": {
+      "name": "星空窗台",
+      "aliases": ["星空窗台", "星空窗户", "窗台星空", "starry window"],
+      "style_tags": ["治愈", "童话"],
+      "mood": "深蓝夜空与暖色窗台",
+      "dark_scene": true,
+      "default_palette": "starry_blue",
+      "layers": {
+        "subject": [
+          {"name": "巨大月亮", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "星云团", "size": "L", "tag": "cover", "material_hint": "镭射"},
+          {"name": "远山剪影", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "窗台植物", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "针织毯子", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "热可可杯", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "趴窗台的猫", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蜡烛", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "小盆栽", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "木质窗框", "size": "L", "tag": "seam", "material_hint": "和纸"},
+          {"name": "望远镜", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "小桌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "灯串", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "窗台木板", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "深蓝夜空", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "银河带", "size": "L", "tag": "texture", "material_hint": "镭射"},
+          {"name": "云层暗部", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "星尘底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "星星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "流星", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "光晕", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "星座连线", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "玻璃反光", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "手写便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "月尘颗粒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "小行星", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "undersea_lab": {
+      "name": "海底废弃实验室",
+      "aliases": ["海底废弃实验室", "海底实验室", "深海实验室", "undersea lab"],
+      "style_tags": ["科幻", "末日"],
+      "mood": "深蓝光束与荧光生物",
+      "dark_scene": true,
+      "default_palette": "aqua_deep",
+      "layers": {
+        "subject": [
+          {"name": "圆形观察窗", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "实验舱主体", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "断裂舱门", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景珊瑚", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "鱼群", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "水草", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "漂浮碎片", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "海星", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "潜水头盔", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "断裂管道", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "控制台", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "培养舱", "size": "M", "tag": "highlight", "material_hint": "PET"},
+          {"name": "潜艇残骸", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "海草床", "size": "M", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "深海蓝黑", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "穿透光束", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "沙地", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "气泡群底纹", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "气泡", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "发光水母", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "荧光点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "锈迹", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "黄黑警示胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "玻璃裂纹", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "沙粒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "漂浮数据标签", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "interstellar_pod": {
+      "name": "星际休眠舱",
+      "aliases": ["星际休眠舱", "休眠舱", "太空舱", "星际舱", "interstellar pod"],
+      "style_tags": ["科幻"],
+      "mood": "冷白灯带与深空黑",
+      "dark_scene": true,
+      "default_palette": "sci_blue",
+      "layers": {
+        "subject": [
+          {"name": "休眠舱主体", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "圆形舷窗", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "驾驶座舱", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景线缆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "金属扶手", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "飘浮工具", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "宇航头盔", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "漂浮数据板", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "散落螺丝", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "控制面板", "size": "M", "tag": "highlight", "material_hint": "PET"},
+          {"name": "舱门", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "氧气罐", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "观测屏", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "金属舱壁", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "深空黑", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "星系旋臂", "size": "L", "tag": "texture", "material_hint": "镭射"},
+          {"name": "星尘", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "金属舱壁底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "指示灯点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "全息数据条", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "警示标识", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "螺丝", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "冷凝水珠", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "舱内编号贴", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "old_bookstore": {
+      "name": "旧书店",
+      "aliases": ["旧书店", "老书店", "二手书店", "old bookstore"],
+      "style_tags": ["复古", "治愈"],
+      "mood": "暖黄灯光与纸张气味",
+      "dark_scene": false,
+      "default_palette": "paper_warm",
+      "layers": {
+        "subject": [
+          {"name": "满墙书墙", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "橱窗书堆", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "柜台与收银机", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "书堆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "翻开的书", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "咖啡杯", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "绿植", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "店猫", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "老式台灯", "size": "S", "tag": "highlight", "material_hint": "PET"}
+        ],
+        "midground": [
+          {"name": "书架", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木梯", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "落地灯", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "地球仪", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木质柜台", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暗色墙纸", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "书架底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "布艺书签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "灰尘光点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "手写标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "书脊贴", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "咖啡渍", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "garden_courtyard": {
+      "name": "古风庭院",
+      "aliases": ["古风庭院", "中式庭院", "庭院", "garden courtyard"],
+      "style_tags": ["古风"],
+      "mood": "白墙黛瓦，竹影与水墨天光",
+      "dark_scene": false,
+      "default_palette": "paper_warm",
+      "layers": {
+        "subject": [
+          {"name": "月洞门", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "飞檐亭台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "青石拱桥", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景竹丛", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "石灯笼", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "青苔石阶", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "落花", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "藤蔓", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "小水缸", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "回廊立柱", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木格窗", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "石桌石凳", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "假山", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "纸灯笼", "size": "S", "tag": "highlight", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "白墙底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "青砖地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "水墨天空", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "远山剪影", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "落叶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "飞鸟", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "墨点", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "印章贴", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水波纹", "size": "S", "tag": "highlight", "material_hint": "PET"}
+        ]
+      }
+    },
+    "tea_room": {
+      "name": "中式茶室",
+      "aliases": ["中式茶室", "茶室", "茶席", "tea room"],
+      "style_tags": ["古风"],
+      "mood": "竹席木香，一盏暖灯",
+      "dark_scene": false,
+      "default_palette": "paper_warm",
+      "layers": {
+        "subject": [
+          {"name": "茶案", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "博古架", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "折叠屏风", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "竹帘", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "紫砂壶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "香炉", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "插花", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "茶点碟", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蒲团", "size": "M", "tag": "seam", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "木格窗", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "矮几", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "书架", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "纸灯笼", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "挂画相框", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "竹席纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "水墨墙面", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "茶叶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "印章贴", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "手写标签", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "chapel": {
+      "name": "西式教堂",
+      "aliases": ["西式教堂", "教堂", "礼拜堂", "chapel"],
+      "style_tags": ["西式"],
+      "mood": "彩窗光柱与石廊回声",
+      "dark_scene": false,
+      "default_palette": "paper_warm",
+      "layers": {
+        "subject": [
+          {"name": "彩绘玻璃窗", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "拱形祭坛", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "长椅排", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "烛台", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "祈祷椅", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "花环", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "石柱基座", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "地毯边", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "长椅", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "石柱", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "拱门", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "管风琴", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "香炉", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "石墙纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "石板地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "彩窗光斑", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "穹顶暗部", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "烛光点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "灰尘光点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "euro_kitchen": {
+      "name": "欧式厨房",
+      "aliases": ["欧式厨房", "西式厨房", "厨房", "european kitchen"],
+      "style_tags": ["西式"],
+      "mood": "白瓷砖与铜锅的暖调日常",
+      "dark_scene": false,
+      "default_palette": "retro_pop",
+      "layers": {
+        "subject": [
+          {"name": "开放式灶台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "中岛台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "餐边柜", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "铜锅", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "砧板与蔬菜", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "咖啡杯", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "面粉袋", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "盆栽", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "餐巾", "size": "M", "tag": "seam", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "吊柜", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "烤箱", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "餐桌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "调料架", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "白瓷砖墙", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "窗格底纹", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "手写标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "调料粒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "贴纸标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "mushroom_house": {
+      "name": "童话蘑菇屋",
+      "aliases": ["童话蘑菇屋", "蘑菇屋", "树洞屋", "mushroom house"],
+      "style_tags": ["童话"],
+      "mood": "巨型菌盖下的萤火微光",
+      "dark_scene": false,
+      "default_palette": "autumn_amber",
+      "layers": {
+        "subject": [
+          {"name": "巨型蘑菇屋", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "树洞门", "size": "M", "tag": "cover", "material_hint": "和纸"},
+          {"name": "蘑菇伞盖", "size": "L", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "萤火虫", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "小蘑菇丛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蕨类丛", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "木栅栏", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "南瓜", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "松鼠", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "弯曲树干", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "林间木牌", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "石阶", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "小窗", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "纸灯笼", "size": "S", "tag": "highlight", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "暖橙雾气", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "草地纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "远处树影剪影", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "星空底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "萤火点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "星星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "苔藓块", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "松果", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "飘落叶片", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "winter_town": {
+      "name": "冬日小镇",
+      "aliases": ["冬日小镇", "雪国小镇", "雪夜小镇", "winter town"],
+      "style_tags": ["治愈"],
+      "mood": "积雪屋顶与暖窗灯光",
+      "dark_scene": false,
+      "default_palette": "cold_rain",
+      "layers": {
+        "subject": [
+          {"name": "尖顶木屋", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "雪覆盖的教堂", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "石桥", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "雪堆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "松树", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "雪人", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木栅栏", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "路灯", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "门口盆栽", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "烟囱", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木窗", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "绿色邮筒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "长椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "雪橇", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "雪地纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "灰白天空", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "雾气", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "屋顶积雪底纹", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "雪点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "松果", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "lighthouse": {
+      "name": "海边灯塔",
+      "aliases": ["海边灯塔", "灯塔", "海岸灯塔", "lighthouse"],
+      "style_tags": ["治愈"],
+      "mood": "深蓝海面与旋转光束",
+      "dark_scene": true,
+      "default_palette": "aqua_deep",
+      "layers": {
+        "subject": [
+          {"name": "白色灯塔", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "礁石群", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "海崖", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景礁石", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "海草", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "贝壳", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "渔网", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "浮标", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "海星", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "栈桥", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木栏杆", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "救生圈", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "小船", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "信号灯", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ],
+        "background": [
+          {"name": "深海蓝黑", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "海浪纹理", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "云层暗部", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "穿透光束", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "气泡", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "灯塔光束", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "荧光点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "沙粒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水波纹", "size": "S", "tag": "highlight", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "rooftop_night": {
+      "name": "天台夜景",
+      "aliases": ["天台夜景", "楼顶夜景", "天台", "rooftop night"],
+      "style_tags": ["科幻"],
+      "mood": "霓虹城市与天台的风",
+      "dark_scene": true,
+      "default_palette": "neon_cyan",
+      "layers": {
+        "subject": [
+          {"name": "城市天际线", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "水塔", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "天台围栏", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景护栏", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "空调外机", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "塑料椅", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "啤酒罐", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "天线", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "晾衣绳与白衬衫", "size": "M", "tag": "seam", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "霓虹招牌", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "楼梯出口", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "卫星锅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蒸汽管道", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "霓虹灯管", "size": "M", "tag": "highlight", "material_hint": "镭射"}
+        ],
+        "background": [
+          {"name": "霓虹紫黑天幕", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "楼群剪影", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "云层暗部", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "湿地面反光", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "灯牌文字", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "电流火花", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "雨水溅点", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "涂鸦贴纸", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "数据光点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "故障条纹", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "last_subway": {
+      "name": "地铁末班车",
+      "aliases": ["地铁末班车", "末班车", "地铁车厢", "last subway"],
+      "style_tags": ["科幻"],
+      "mood": "空车厢、冷白灯与隧道风",
+      "dark_scene": true,
+      "default_palette": "sci_blue",
+      "layers": {
+        "subject": [
+          {"name": "地铁车厢", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "站台屏蔽门", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "隧道口", "size": "M", "tag": "cover", "material_hint": "白墨"}
+        ],
+        "foreground": [
+          {"name": "前景扶手", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "拉环", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "行李箱", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "站台座椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "垃圾桶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "铁皮栏杆", "size": "S", "tag": "plain", "material_hint": "PET"}
+        ],
+        "midground": [
+          {"name": "自动贩卖机", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "指示牌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "监控摄像头", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "广告灯箱", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "闸机", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "金属舱壁底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "隧道暗部", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "站台地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "灯带底纹", "size": "L", "tag": "texture", "material_hint": "镭射"}
+        ],
+        "fragments": [
+          {"name": "指示灯点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "广告灯箱字", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "票据", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "灰尘光点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "警示胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "玻璃反光", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "数据光点", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "midnight_diner": {
+      "name": "深夜食堂",
+      "aliases": ["深夜食堂", "居酒屋", "深夜小馆", "midnight diner"],
+      "style_tags": ["治愈"],
+      "mood": "雨夜暖帘与灶台蒸汽",
+      "dark_scene": true,
+      "default_palette": "warm_retro",
+      "layers": {
+        "subject": [
+          {"name": "居酒屋门头", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "吧台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "料理台", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "纸灯笼", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "暖帘", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "酒瓶", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "碗筷", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "菜单牌", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "门口盆栽", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "吧台椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "烤架", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "冰柜", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "挂钟", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "暗色木墙", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "雨夜窗户", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "暖黄光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "手写菜单字", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "票据", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "筷子", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "店猫", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "flower_shop": {
+      "name": "街角花店",
+      "aliases": ["街角花店", "花店", "鲜花店", "flower shop"],
+      "style_tags": ["治愈"],
+      "mood": "花桶、玻璃窗与午后暖光",
+      "dark_scene": false,
+      "default_palette": "autumn_amber",
+      "layers": {
+        "subject": [
+          {"name": "花店门头", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "花桶陈列", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "玻璃橱窗", "size": "L", "tag": "cover", "material_hint": "PET"}
+        ],
+        "foreground": [
+          {"name": "花束", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "散落花瓣", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "浇水壶", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "牛皮纸袋", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "绿植", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "店猫", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "木质货架", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "收银台", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "藤编篮", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "黑板菜单", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "白瓷砖墙", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "玻璃门底", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "飘落叶片", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "手写价格标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "玻璃水珠", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "丝带", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "cafe_window": {
+      "name": "咖啡馆窗边",
+      "aliases": ["咖啡馆窗边", "咖啡馆", "咖啡店", "cafe window"],
+      "style_tags": ["治愈"],
+      "mood": "落地窗、咖啡渍与午后光",
+      "dark_scene": false,
+      "default_palette": "paper_warm",
+      "layers": {
+        "subject": [
+          {"name": "落地窗", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "靠窗卡座", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "咖啡吧台", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "咖啡杯", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "翻开的书", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "牛角包", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "绿植", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "针织毯子", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "店猫", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "小桌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "书架", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吧台椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "挂画相框", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暗色墙纸", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "窗格底纹", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "咖啡渍", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "手写标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "玻璃水珠", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "灰尘光点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "布艺书签", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "classroom": {
+      "name": "校园教室",
+      "aliases": ["校园教室", "教室", "课堂", "classroom"],
+      "style_tags": ["治愈"],
+      "mood": "粉笔灰、午后的窗与课桌",
+      "dark_scene": false,
+      "default_palette": "neutral",
+      "layers": {
+        "subject": [
+          {"name": "黑板讲台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "课桌排", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "窗户", "size": "M", "tag": "cover", "material_hint": "PET"}
+        ],
+        "foreground": [
+          {"name": "课本堆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "笔袋", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水杯", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "折叠椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "扫帚", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "盆栽", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "投影幕", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "公告栏", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊扇", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "储物柜", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "挂钟", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "米黄墙砖", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "水磨石地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "窗格底纹", "size": "L", "tag": "texture", "material_hint": "PET"},
+          {"name": "黑板底纹", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "粉笔灰", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "纸屑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "贴纸胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "手写标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "票据", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "music_room": {
+      "name": "音乐练习室",
+      "aliases": ["音乐练习室", "排练室", "琴房", "music room"],
+      "style_tags": ["复古"],
+      "mood": "吸音棉、谱架与暖灯",
+      "dark_scene": false,
+      "default_palette": "retro_pop",
+      "layers": {
+        "subject": [
+          {"name": "架子鼓", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "立式钢琴", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "隔音墙", "size": "L", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "吉他架", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "音箱", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "谱架", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "矿泉水瓶", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "线缆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "耳机", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "麦克风", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "折叠椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "效果器", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "海报", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "吸音棉墙", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "隔音门底纹", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "音符贴", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "贴纸胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "电线", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "票据", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "涂鸦贴纸", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "cloud_train": {
+      "name": "云上列车",
+      "aliases": ["云上列车", "云海列车", "天空列车", "cloud train"],
+      "style_tags": ["童话"],
+      "mood": "云海、月光与悬浮车厢",
+      "dark_scene": true,
+      "default_palette": "starry_blue",
+      "layers": {
+        "subject": [
+          {"name": "悬浮列车车厢", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "云海站台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "巨大月亮", "size": "L", "tag": "cover", "material_hint": "PET"}
+        ],
+        "foreground": [
+          {"name": "前景云团", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "金属扶手", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "行李箱", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "飘浮羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "信号灯", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "望远镜", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "车厢窗", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "站台钟", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "灯串", "size": "M", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "悬浮台阶", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "云中拱门", "size": "L", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "深蓝夜空", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "银河带", "size": "L", "tag": "texture", "material_hint": "镭射"},
+          {"name": "云层暗部", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "星尘底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "星星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "流星", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "星座连线", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "月尘颗粒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "数据光点", "size": "S", "tag": "highlight", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "dragon_lair": {
+      "name": "龙之巢穴",
+      "aliases": ["龙之巢穴", "龙巢", "巨龙巢穴", "dragon lair"],
+      "style_tags": ["末日"],
+      "mood": "灰烬、余烬与金币反光",
+      "dark_scene": true,
+      "default_palette": "ash_gray",
+      "layers": {
+        "subject": [
+          {"name": "盘踞巨龙", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "宝箱堆", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "龙骨拱门", "size": "L", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "金币堆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "断剑", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "碎石", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "锁链", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "火把", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "破盾", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "石柱", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "火盆", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "铁王座", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "旗帜", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "铁链", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "灰烬天空", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "龟裂地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "岩壁暗部", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "烟雾底纹", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "火花点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "余烬光点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "金币", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "警示胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "锈斑块", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "碎玻璃", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "乌鸦", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "尘埃颗粒", "size": "S", "tag": "highlight", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "potion_shop": {
+      "name": "魔法药水铺",
+      "aliases": ["魔法药水铺", "药水铺", "魔药店", "potion shop"],
+      "style_tags": ["童话"],
+      "mood": "紫雾、烛光与荧光药水",
+      "dark_scene": true,
+      "default_palette": "arcane_purple",
+      "layers": {
+        "subject": [
+          {"name": "药水架", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "坩埚", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "魔法书堆", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "药水瓶", "size": "M", "tag": "highlight", "material_hint": "PET"},
+          {"name": "草药束", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "蜡烛", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "水晶球", "size": "M", "tag": "highlight", "material_hint": "PET"},
+          {"name": "店猫", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "天平", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "木梯", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "抽屉柜", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "扫帚", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "招牌", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "暗紫墙面", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "魔法阵底纹", "size": "L", "tag": "texture", "material_hint": "镭射"},
+          {"name": "烟雾底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "魔法光点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "荧光点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "手写标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蜡滴", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "蛛网", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "印章贴", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "space_observatory": {
+      "name": "太空站观测台",
+      "aliases": ["太空站观测台", "观测台", "空间站", "space observatory"],
+      "style_tags": ["科幻"],
+      "mood": "环形舷窗与冷白灯带",
+      "dark_scene": true,
+      "default_palette": "sci_blue",
+      "layers": {
+        "subject": [
+          {"name": "环形观测窗", "size": "L", "tag": "cover", "material_hint": "PET"},
+          {"name": "控制台", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "太空望远镜", "size": "L", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "金属扶手", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "数据板", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "宇航头盔", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "飘浮工具", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "前景线缆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "螺丝", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "观测屏", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "舱门", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "氧气罐", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "座椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "机械臂", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "深空黑", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "星系旋臂", "size": "L", "tag": "texture", "material_hint": "镭射"},
+          {"name": "星尘", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "金属舱壁底纹", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "指示灯点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "全息数据条", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "星点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "警示标识", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "冷凝水珠", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "数据光点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "舱内编号贴", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "desert_caravan": {
+      "name": "沙漠商队驿站",
+      "aliases": ["沙漠商队驿站", "沙漠驿站", "商队", "desert caravan"],
+      "style_tags": ["末日"],
+      "mood": "土墙、沙尘与篝火余温",
+      "dark_scene": false,
+      "default_palette": "autumn_amber",
+      "layers": {
+        "subject": [
+          {"name": "土坯驿站", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "骆驼商队", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "拱形门洞", "size": "L", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景沙丘", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "仙人掌", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "木箱", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水袋", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "破布条", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "陶罐", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "遮阳棚", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "木栅栏", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水井", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "招牌", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "篝火", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ],
+        "background": [
+          {"name": "沙地纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖橙雾气", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "远山剪影", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "龟裂地面", "size": "L", "tag": "texture", "material_hint": "和纸"}
+        ],
+        "fragments": [
+          {"name": "沙粒", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "尘埃颗粒", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "手写木牌字", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "羽毛", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "碎布片", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "蛛网", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    },
+    "polar_station": {
+      "name": "雪原观测站",
+      "aliases": ["雪原观测站", "极地观测站", "雪原站", "polar station"],
+      "style_tags": ["科幻"],
+      "mood": "极夜、探照灯与极光",
+      "dark_scene": true,
+      "default_palette": "polar_ice",
+      "layers": {
+        "subject": [
+          {"name": "穹顶观测站", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "雷达塔", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "雪地车", "size": "M", "tag": "cover", "material_hint": "和纸"}
+        ],
+        "foreground": [
+          {"name": "前景雪堆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "警示杆", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "工具箱", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "缆绳", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "破布条", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "冰锥", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "天线", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "舱门", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "氧气罐", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "探照灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "金属扶手", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "极夜天空", "size": "L", "tag": "texture", "material_hint": "白墨"},
+          {"name": "雪地纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "冰裂纹底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "极光带", "size": "L", "tag": "texture", "material_hint": "镭射"}
+        ],
+        "fragments": [
+          {"name": "雪点", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "极光光晕", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "指示灯点", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "警示胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "冷凝水珠", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "碎玻璃", "size": "S", "tag": "highlight", "material_hint": "PET"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "星点", "size": "S", "tag": "highlight", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "french_kitchen": {
+      "name": "法式厨房",
+      "aliases": ["法式厨房", "法式厨房的午后", "奶油风厨房", "french kitchen"],
+      "style_tags": ["西式"],
+      "mood": "奶油白橱柜、黄铜五金与午后斜光",
+      "dark_scene": false,
+      "default_palette": "paper_warm",
+      "layers": {
+        "subject": [
+          {"name": "奶油白橱柜墙", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "中岛台带大理石台面", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "拱形窗", "size": "M", "tag": "cover", "material_hint": "PET"}
+        ],
+        "foreground": [
+          {"name": "黄铜水龙头", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "藤编面包篮", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "咖啡杯与托盘", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "香草盆栽", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "亚麻餐巾", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "法棍与奶酪", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "吊灯", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "开放式搁架", "size": "L", "tag": "plain", "material_hint": "和纸"},
+          {"name": "复古烤箱", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "餐椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "黄铜挂锅架", "size": "M", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "奶油色瓷砖墙", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "木地板", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "暖光晕底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "窗外庭院", "size": "L", "tag": "texture", "material_hint": "PET"}
+        ],
+        "fragments": [
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "面粉手印", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "手写菜谱卡", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "黄铜小勺", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "干花束", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "便签", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "镭射"}
+        ]
+      }
+    },
+    "grid_street": {
+      "name": "格子间街景",
+      "aliases": ["格子间街景", "格子间", "店铺街景", "grid street"],
+      "style_tags": ["治愈"],
+      "mood": "一格一店，暖光招牌，烟火气",
+      "dark_scene": false,
+      "default_palette": "warm_retro",
+      "layers": {
+        "subject": [
+          {"name": "转角咖啡店", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "花店门面", "size": "L", "tag": "cover", "material_hint": "和纸"},
+          {"name": "面包店橱窗", "size": "M", "tag": "cover", "material_hint": "PET"}
+        ],
+        "foreground": [
+          {"name": "门口立牌", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "自行车", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "盆栽", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "遮阳伞", "size": "M", "tag": "seam", "material_hint": "和纸"},
+          {"name": "外卖箱", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "店猫", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "midground": [
+          {"name": "霓虹招牌", "size": "M", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "自动贩卖机", "size": "M", "tag": "plain", "material_hint": "PET"},
+          {"name": "长椅", "size": "M", "tag": "plain", "material_hint": "和纸"},
+          {"name": "路灯", "size": "S", "tag": "highlight", "material_hint": "和纸"},
+          {"name": "消防栓", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ],
+        "background": [
+          {"name": "格子地面", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "店铺墙砖", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "天空底纹", "size": "L", "tag": "texture", "material_hint": "和纸"},
+          {"name": "卷帘门底纹", "size": "L", "tag": "texture", "material_hint": "白墨"}
+        ],
+        "fragments": [
+          {"name": "灯牌文字", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "价格标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "涂鸦贴纸", "size": "S", "tag": "seam", "material_hint": "和纸"},
+          {"name": "纸袋", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+          {"name": "雨水溅点", "size": "S", "tag": "plain", "material_hint": "PET"},
+          {"name": "传单", "size": "S", "tag": "plain", "material_hint": "和纸"},
+          {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "和纸"}
+        ]
+      }
+    }
+  },
+  "generic": {
+    "name": "泛化主题",
+    "aliases": [],
+    "style_tags": ["通用"],
+    "mood": "中性场景，待用户补充细节",
+    "dark_scene": false,
+    "default_palette": "neutral",
+    "layers": {
+      "subject": [
+        {"name": "主体大景物", "size": "L", "tag": "cover", "material_hint": "和纸"},
+        {"name": "主体建筑/容器", "size": "L", "tag": "cover", "material_hint": "和纸"},
+        {"name": "次要焦点物件", "size": "M", "tag": "cover", "material_hint": "和纸"}
+      ],
+      "foreground": [
+        {"name": "前景植物", "size": "M", "tag": "seam", "material_hint": "和纸"},
+        {"name": "前景小物件", "size": "S", "tag": "plain", "material_hint": "和纸"},
+        {"name": "前景遮挡物", "size": "M", "tag": "seam", "material_hint": "和纸"},
+        {"name": "前景散落元素", "size": "S", "tag": "plain", "material_hint": "和纸"},
+        {"name": "前景边缘装饰", "size": "M", "tag": "seam", "material_hint": "和纸"},
+        {"name": "前景道具", "size": "S", "tag": "plain", "material_hint": "和纸"}
+      ],
+      "midground": [
+        {"name": "中层配件 A", "size": "M", "tag": "plain", "material_hint": "和纸"},
+        {"name": "中层配件 B", "size": "M", "tag": "plain", "material_hint": "和纸"},
+        {"name": "中层家具", "size": "M", "tag": "plain", "material_hint": "和纸"},
+        {"name": "中层标识牌", "size": "S", "tag": "plain", "material_hint": "和纸"},
+        {"name": "中层绿植", "size": "M", "tag": "seam", "material_hint": "和纸"}
+      ],
+      "background": [
+        {"name": "氛围天空", "size": "L", "tag": "texture", "material_hint": "和纸"},
+        {"name": "地面纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+        {"name": "墙面纹理", "size": "L", "tag": "texture", "material_hint": "和纸"},
+        {"name": "远景剪影", "size": "L", "tag": "texture", "material_hint": "白墨"}
+      ],
+      "fragments": [
+        {"name": "光斑", "size": "S", "tag": "highlight", "material_hint": "镭射"},
+        {"name": "星点/尘点", "size": "S", "tag": "highlight", "material_hint": "PET"},
+        {"name": "文字胶带", "size": "S", "tag": "seam", "material_hint": "和纸"},
+        {"name": "小生物", "size": "S", "tag": "plain", "material_hint": "和纸"},
+        {"name": "纹理碎片", "size": "S", "tag": "seam", "material_hint": "和纸"},
+        {"name": "水汽/烟雾", "size": "S", "tag": "plain", "material_hint": "PET"},
+        {"name": "贴纸标签", "size": "S", "tag": "plain", "material_hint": "和纸"},
+        {"name": "几何点缀", "size": "S", "tag": "plain", "material_hint": "镭射"}
+      ]
+    }
+  }
+}

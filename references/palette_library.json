@@ -1,0 +1,166 @@
+{
+  "version": "1.0.0",
+  "contrast_target": 2.5,
+  "palettes": {
+    "warm_retro": {
+      "name": "暖调怀旧",
+      "main": "#B07A4A",
+      "sub": "#E6D2B5",
+      "accent": "#5F7A55",
+      "light": "黄昏柔光，光源在左上 45 度，暖而不刺",
+      "shadow": "深褐半调阴影，边界柔化 20%",
+      "material_bias": ["和纸", "白墨"],
+      "note": "主体用主色，远景用辅色压淡，点缀色只出现在小碎件上"
+    },
+    "cold_rain": {
+      "name": "冷调雨夜",
+      "main": "#2C3E50",
+      "sub": "#A8BFD0",
+      "accent": "#F2B84B",
+      "light": "冷蓝月光 + 暖黄台灯双光源，暖光只占 1/4 面积",
+      "shadow": "冷蓝深影，湿面反光用横向高光条",
+      "material_bias": ["白墨", "PET", "镭射"],
+      "note": "深色场景必须留至少 2 个高光点，否则整幅发闷"
+    },
+    "autumn_amber": {
+      "name": "秋日琥珀",
+      "main": "#C46A2B",
+      "sub": "#E9C58A",
+      "accent": "#5E7346",
+      "light": "午后逆光，丁达尔光束从右上斜切",
+      "shadow": "暖棕投影，落叶区域加深",
+      "material_bias": ["和纸", "镭射"],
+      "note": "橙色面积别超过 60%，用绿色压一压才不腻"
+    },
+    "neon_cyan": {
+      "name": "霓虹青紫",
+      "main": "#0D0B1F",
+      "sub": "#21D4C2",
+      "accent": "#FF3D8B",
+      "light": "霓虹背光，青紫双色边缘光，湿地面反射",
+      "shadow": "纯黑硬阴影，边缘带青光描边",
+      "material_bias": ["镭射", "PET", "白墨"],
+      "note": "镭射只做招牌与光效，主体结构用哑光，否则看不出层次"
+    },
+    "retro_pop": {
+      "name": "复古波普",
+      "main": "#E8C36B",
+      "sub": "#F4E9D8",
+      "accent": "#D9453F",
+      "light": "正午平光，荧光灯管冷白补光",
+      "shadow": "短硬阴影，模拟印刷网点",
+      "material_bias": ["和纸", "PET"],
+      "note": "红黄对比要留白隔开，直接相邻会显脏"
+    },
+    "ash_gray": {
+      "name": "灰烬废土",
+      "main": "#4A4A46",
+      "sub": "#9A968C",
+      "accent": "#D98C2B",
+      "light": "灰白散射光，无明确光源方向",
+      "shadow": "大面积尘土阴影，边界脏化",
+      "material_bias": ["和纸", "白墨"],
+      "note": "橙只用于警示与火花，面积控制在 10% 以内"
+    },
+    "starry_blue": {
+      "name": "深空星蓝",
+      "main": "#101A3A",
+      "sub": "#3A5BA0",
+      "accent": "#F2D06B",
+      "light": "月光冷白主光 + 窗台暖黄辅光",
+      "shadow": "深蓝渐变阴影，星点处提亮",
+      "material_bias": ["白墨", "镭射", "PET"],
+      "note": "月亮用 PET 半透，星云用镭射，两者别叠在同一位置"
+    },
+    "aqua_deep": {
+      "name": "深海幽碧",
+      "main": "#061A24",
+      "sub": "#1F6F78",
+      "accent": "#4FE0C0",
+      "light": "顶部斜射光束穿透水面，体积光",
+      "shadow": "水下蓝绿衰减，越远越暗越灰",
+      "material_bias": ["白墨", "PET", "镭射"],
+      "note": "光束用 PET 叠加，荧光生物用镭射，其余全部哑光"
+    },
+    "sci_blue": {
+      "name": "舰载冷蓝",
+      "main": "#0B1420",
+      "sub": "#2A4A6B",
+      "accent": "#7FE3FF",
+      "light": "舱内冷白灯带，硬边直射",
+      "shadow": "金属硬阴影，高光窄而亮",
+      "material_bias": ["和纸", "PET", "镭射"],
+      "note": "冷色占比过高时，加一块暖色警示贴平衡"
+    },
+    "paper_warm": {
+      "name": "纸张暖棕",
+      "main": "#8B5E3C",
+      "sub": "#E4D3B8",
+      "accent": "#C9A227",
+      "light": "暖黄钨丝灯，光晕柔和扩散",
+      "shadow": "棕褐软阴影，纸面有轻微噪点",
+      "material_bias": ["和纸", "白墨"],
+      "note": "书脊颜色可杂，但墙面必须统一，否则视觉打架"
+    },
+    "neutral": {
+      "name": "中性通用",
+      "main": "#6B6B6B",
+      "sub": "#D9D9D9",
+      "accent": "#E07A5F",
+      "light": "45 度柔和主光，无强对比",
+      "shadow": "中性灰软阴影",
+      "material_bias": ["和纸", "PET"],
+      "note": "泛化模板建议用户补充主色，否则容易平庸"
+    },
+    "arcane_purple": {
+      "name": "奥术紫雾",
+      "main": "#241436",
+      "sub": "#6B4A8F",
+      "accent": "#7FE0B0",
+      "light": "紫雾弥漫，魔法光从中心向外扩散",
+      "shadow": "深紫软阴影，边缘带荧光描边",
+      "material_bias": ["镭射", "PET", "白墨"],
+      "note": "荧光绿只做光效与药水，别铺成面，否则整幅发飘"
+    },
+    "polar_ice": {
+      "name": "极地冰蓝",
+      "main": "#12283A",
+      "sub": "#B7DCEA",
+      "accent": "#E86A4A",
+      "light": "极夜冷白主光 + 探照灯暖橙，冷暖对比强烈",
+      "shadow": "冰蓝硬阴影，雪面反光弱化",
+      "material_bias": ["白墨", "PET", "镭射"],
+      "note": "冷白占八成，暖橙只做救援标识与灯光，别超过 10%"
+    }
+  },
+  "style_map": {
+    "复古": "warm_retro",
+    "古风": "paper_warm",
+    "西式": "paper_warm",
+    "末日": "ash_gray",
+    "科幻": "sci_blue",
+    "童话": "autumn_amber",
+    "治愈": "cold_rain",
+    "通用": "neutral"
+  },
+  "complexity_profiles": {
+    "minimal": {
+      "name": "简约版",
+      "layer_counts": {"subject": 1, "foreground": 2, "midground": 1, "background": 1, "fragments": 3},
+      "total_range": [8, 14],
+      "desc": "留白优先，只保留最能说明主题的元素，适合新手第一张"
+    },
+    "standard": {
+      "name": "标准版",
+      "layer_counts": {"subject": 2, "foreground": 4, "midground": 3, "background": 2, "fragments": 5},
+      "total_range": [15, 24],
+      "desc": "层次完整，兼顾可读性与丰富度，推荐默认"
+    },
+    "rich": {
+      "name": "堆满版",
+      "layer_counts": {"subject": 3, "foreground": 6, "midground": 5, "background": 3, "fragments": 8},
+      "total_range": [25, 40],
+      "desc": "信息密度高，适合有经验的玩家，注意层数仍不超过 5"
+    }
+  }
+}
